@@ -1,0 +1,8 @@
+numpy>=1.26
+pandas>=2.0
+
+# 后续扩展层（项目 04 AI 叠加和评分卡项目才需要）
+# scikit-learn
+# lightgbm
+# shap
+# matplotlib
